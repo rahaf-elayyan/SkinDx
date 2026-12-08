@@ -1,0 +1,11 @@
+torch==2.9.1
+torchvision
+timm==1.0.29
+scikit-learn==1.8.0
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+pillow
+tqdm
