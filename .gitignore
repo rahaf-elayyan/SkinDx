@@ -1,0 +1,9 @@
+data/
+PanDerm/
+pretrain_weight/
+outputs/weights/
+outputs/data_cache/
+outputs/plots/
+
+.ipynb_checkpoints/
+__pycache__/
